@@ -11,3 +11,6 @@ coverage.xml
 .mypy_cache/
 .ruff_cache/
 .DS_Store
+
+# Claude Code worktrees (subagent and --worktree checkouts): local only, never tracked.
+.claude/worktrees/
